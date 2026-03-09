@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create vite@latest . -- --template react-ts)",
+      "Bash(npm install)",
+      "Bash(npm install -D tailwindcss @tailwindcss/vite)",
+      "Bash(npx shadcn@latest init -d)",
+      "Bash(npx shadcn@latest add card input label select tabs badge separator table tooltip -y)",
+      "Bash(npx shadcn@latest add switch -y)",
+      "Bash(npx tsc -b)",
+      "Bash(npm run build)"
+    ]
+  }
+}
